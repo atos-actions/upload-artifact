@@ -1,3 +1,9 @@
+## [2.2.31](https://github.com/atos-actions/upload-artifact/compare/v2.2.30...v2.2.31) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semantic-release from 26.0.1 to 26.0.2 in the semantic-release group across 1 directory ([#337](https://github.com/atos-actions/upload-artifact/issues/337)) ([9a2c1f6](https://github.com/atos-actions/upload-artifact/commit/9a2c1f616f6ab2cf2cb556dc754e603021a76936))
+
 ## [2.2.30](https://github.com/atos-actions/upload-artifact/compare/v2.2.29...v2.2.30) (2026-12-10)
 
 ### Dependencies and Other Build Updates
