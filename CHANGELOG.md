@@ -1,3 +1,9 @@
+## [2.2.33](https://github.com/atos-actions/upload-artifact/compare/v2.2.32...v2.2.33) (2026-12-16)
+
+### Dependencies and Other Build Updates
+
+* **deps:** bump semver from 7.6.0 to 7.8.6 ([#339](https://github.com/atos-actions/upload-artifact/issues/339)) ([6fc9dd8](https://github.com/atos-actions/upload-artifact/commit/6fc9dd890e050e6e58f8a51d85c679e54ab819fc))
+
 ## [2.2.32](https://github.com/atos-actions/upload-artifact/compare/v2.2.31...v2.2.32) (2026-12-15)
 
 ### Dependencies and Other Build Updates
